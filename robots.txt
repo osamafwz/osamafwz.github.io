@@ -2,3 +2,11 @@ User-agent: *
 Allow: /
 
 Sitemap: https://alfihrist-sitemap.osamafawzy457.workers.dev/sitemap.xml
+Sitemap: https://osamafwz.github.io/alfihrist/sitemap.xml
+Sitemap: https://sor-sitemap.osamafwz.workers.dev/sitemap.xml
+Sitemap: https://osamafwz.github.io/literary-library/sitemap.xml
+Sitemap: https://doctooor-sitemap.osamafwz.workers.dev/sitemap.xml
+Sitemap: https://osamafwz.github.io/doctooor/sitemap.xml
+Sitemap: https://mazazeek-sitemap.osamafwz.workers.dev/sitemap.xml
+Sitemap: https://osamafwz.github.io/mazazeek/sitemap.xml
+Sitemap: https://osamafwz.github.io/el-selk/sitemap.xml
